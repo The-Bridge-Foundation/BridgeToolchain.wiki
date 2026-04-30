@@ -49,6 +49,17 @@ Console::Printf("you typed: %s\n", input)
 
 ---
 
+### `Console::Scanf(format string, ...) int32`
+
+Reads from stdin and sets the provided variables following the provided format verbs.
+
+```bridge
+set a,b int
+Console::Scanf("%d %d\n", $a, $b)
+```
+
+---
+
 ## Example
 
 ```bridge
